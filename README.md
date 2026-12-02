@@ -9,3 +9,24 @@ name of group member
 3. newaynesh fsha      wour/0514/17   (https://github.com/neway24)
 4. hikmet abdu         wour/1481/17   (https://github.com/Hikmet99Git)
 5. bereket wasihun     wour/0142/17   (https://github.com/bereket-wasihun)
+
+
+## How to run the project locally
+
+Requirements: Java 17, Maven 3.9+, PostgreSQL (a database named `ethiocareer`).
+
+```powershell
+# 1. create the database once (pgAdmin or psql):  CREATE DATABASE ethiocareer;
+# 2. give the app your PostgreSQL password (same PowerShell window):
+$env:DB_PASSWORD='your-postgres-password'
+# 3. start the app
+mvn spring-boot:run
+```
+
+Run the unit tests with `mvn test`.
+
+## Team workflow
+
+- Never push directly to `main`.
+- Create a branch named after yourself, make small commits with clear messages, and open a Pull Request.
+- At least one teammate must review (and run `mvn test`) before the Pull Request is merged.
