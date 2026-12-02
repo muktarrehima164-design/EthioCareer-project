@@ -1,0 +1,25 @@
+# Build output
+target/
+
+# Uploaded files and logs (never commit these)
+uploads/
+*.log
+startup-error.txt
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/
+
+# Secrets / local config
+.env
+*.env
+application-local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
