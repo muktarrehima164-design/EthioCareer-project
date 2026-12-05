@@ -1,0 +1,12 @@
+# Keeps every editor saving plain UTF-8 (no BOM) - a BOM breaks the Java compiler
+root = true
+
+[*]
+charset = utf-8
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{yml,yaml,json,html,css,js}]
+indent_size = 2
