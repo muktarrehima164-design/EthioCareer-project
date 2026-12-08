@@ -1,0 +1,458 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* Navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background-color: white;
+}
+
+.logo {
+  color: #123c69;
+}
+
+.logo span {
+  color: #f59e0b;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: bold;
+}
+
+.nav-buttons a {
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+.login-btn {
+  color: #123c69;
+}
+
+.register-btn {
+  background-color: #123c69;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 430px;
+  background: linear-gradient(120deg, #123c69, #021b36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 50px 20px;
+  color: white;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 5px;
+  min-width: 0;
+}
+
+.search-box button {
+  background-color: #f59e0b;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero-links a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  border: 1px solid white;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Categories */
+.categories {
+  padding: 60px 7%;
+  text-align: center;
+}
+
+.categories h2,
+.about h2 {
+  margin-bottom: 15px;
+  color: #123c69;
+}
+
+.category-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.category-card {
+  background-color: white;
+  padding: 30px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.category-card h3 {
+  margin-bottom: 15px;
+}
+
+.category-card p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.category-card a {
+  color: #2563a6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* About */
+.about {
+  padding: 50px 10%;
+  text-align: center;
+  background-color: #eaf1f8;
+  line-height: 1.8;
+}
+
+/* Footer */
+footer {
+  background-color: #123c69;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  line-height: 1.8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .search-box,
+  .category-container {
+    flex-direction: column;
+  }
+
+  .category-card {
+    width: 100%;
+  }
+}
+/* Registration Page */
+
+.register-section {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+  background-color: #eaf1f8;
+}
+
+.register-form {
+  background-color: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.register-form h1 {
+  text-align: center;
+  color: #123c69;
+  margin-bottom: 10px;
+}
+
+.register-form p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.register-form label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: bold;
+}
+
+.register-form input,
+.register-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.register-form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px;
+  background-color: #123c69;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login-form {
+  background-color: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h1 {
+  text-align: center;
+  color: #123c69;
+  margin-bottom: 10px;
+}
+
+.login-form p {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.login-form label {
+  display: block;
+  margin: 15px 0 6px;
+  font-weight: bold;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 20px;
+  background-color: #123c69;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.jobs-header {
+  background: #123c69;
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.jobs-header h1 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.jobs-header p {
+  font-size: 17px;
+}
+
+.job-search {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px 15px;
+  flex-wrap: wrap;
+}
+
+.job-search input {
+  width: 280px;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.job-search button {
+  padding: 13px 25px;
+  background: #f59e0b;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.jobs-container {
+  padding: 35px 7%;
+}
+
+.jobs-container h2 {
+  color: #123c69;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.job-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #2563a6;
+}
+
+.job-card h3 {
+  color: #123c69;
+  margin-bottom: 15px;
+}
+
+.job-card p {
+  margin: 10px 0;
+}
+
+.apply-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: #123c69;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.apply-btn:hover {
+  background: #2563a6;
+}
+.internship-header {
+  background: #123c69;
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.internship-header h1 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.internship-header p {
+  font-size: 17px;
+}
+
+.internship-search {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px 15px;
+  flex-wrap: wrap;
+}
+
+.internship-search input {
+  width: 280px;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.internship-search button {
+  padding: 13px 25px;
+  background: #f59e0b;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.internship-container {
+  padding: 35px 7%;
+}
+
+.internship-container h2 {
+  color: #123c69;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.internship-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #f59e0b;
+}
+
+.internship-card h3 {
+  color: #123c69;
+  margin-bottom: 15px;
+}
+
+.internship-card p {
+  margin: 10px 0;
+}
+
+.internship-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: #123c69;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.internship-btn:hover {
+  background: #2563a6;
+}
