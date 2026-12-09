@@ -32,6 +32,10 @@ Run the unit tests with `mvn test`.
 - Create a branch named after yourself, make small commits with clear messages, and open a Pull Request.
 - At least one teammate must review (and run `mvn test`) before the Pull Request is merged.
 
+<<<<<<< HEAD
+
+
+=======
 ## How to run the project locally
 
 Requirements: Java 17, Maven 3.9+, PostgreSQL (a database named `ethiocareer`).
@@ -66,3 +70,4 @@ Run the unit tests with `mvn test`.
    Recieves a request to change status of an application.
 6. ** ApplincationResponse.java **
    Sends application information back as aresponse.
+>>>>>>> 92346c817a75ad6f5a324217becd6634eacaaa9d
