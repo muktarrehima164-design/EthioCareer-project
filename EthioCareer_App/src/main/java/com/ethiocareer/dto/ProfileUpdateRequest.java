@@ -1,53 +1,13 @@
 package com.ethiocareer.dto;
-
 public class ProfileUpdateRequest {
-
-    private String fullName;
-    private String email;
+    private String phone;
+    private String address;
+    private String bio;
     private String education;
-    private String experience;
-    private String location;
-
-    public ProfileUpdateRequest() {
-    }
-
-    public String getFullName() {
-        return fullName;
-    }
-
-    public void setFullName(String fullName) {
-        this.fullName = fullName;
-    }
-
-    public String getEmail() {
-        return email;
-    }
-
-    public void setEmail(String email) {
-        this.email = email;
-    }
-
-    public String getEducation() {
-        return education;
-    }
-
-    public void setEducation(String education) {
-        this.education = education;
-    }
-
-    public String getExperience() {
-        return experience;
-    }
-
-    public void setExperience(String experience) {
-        this.experience = experience;
-    }
-
-    public String getLocation() {
-        return location;
-    }
-
-    public void setLocation(String location) {
-        this.location = location;
-    }
+    private String skills;
+    public String getPhone(){return phone;}public void setPhone(String v){phone=v;}
+    public String getAddress(){return address;}public void setAddress(String v){address=v;}
+    public String getBio(){return bio;}public void setBio(String v){bio=v;}
+    public String getEducation(){return education;}public void setEducation(String v){education=v;}
+    public String getSkills(){return skills;}public void setSkills(String v){skills=v;}
 }
