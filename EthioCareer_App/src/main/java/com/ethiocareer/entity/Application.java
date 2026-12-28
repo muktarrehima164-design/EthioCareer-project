@@ -1,37 +1,39 @@
 package com.ethiocareer.entity;
-import jakarta.persistance.*;
-import java.time.localDate;
+import jakarta.persistence.*;
+import java.time.LocalDateTime;
 @Entity
-@table(name = "applications")
+@Table(name = "applications", uniqueConstraints = {
+    @UniqueConstraint(columnNames = {"job_seeker_id", "vacancy_id"})
+})
 public class Application {
- @Id
- @GeneratedValue(strategy = GenerationType.IDENTITY)
-private Integer applicationId;
-private LocalDate
-applicationDate;
-@Enumerated(EnumType.STRING)
-private ApplicationStatus
-applicationStatus;
-public Applivation() {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "job_seeker_id", nullable = false)
+    private User jobSeeker;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "vacancy_id", nullable = false)
+    private Vacancy vacancy;
+    @Column(length = 3000)
+    private String coverLetter;
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private ApplicationStatus status = ApplicationStatus.PENDING;
+    @Column(nullable = false, updatable = false)
+    private LocalDateTime appliedAt;
+    @PrePersist
+    protected void onCreate() { appliedAt = LocalDateTime.now(); }
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
+    public User getJobSeeker() { return jobSeeker; }
+    public void setJobSeeker(User jobSeeker) { this.jobSeeker = jobSeeker; }
+    public Vacancy getVacancy() { return vacancy; }
+    public void setVacancy(Vacancy vacancy) { this.vacancy = vacancy; }
+    public String getCoverLetter() { return coverLetter; }
+    public void setCoverLetter(String coverLetter) { this.coverLetter = coverLetter; }
+    public ApplicationStatus getStatus() { return status; }
+    public void setStatus(ApplicationStatus status) { this.status = status; }
+    public LocalDateTime getAppliedAt() { return appliedAt; }
+    public void setAppliedAt(LocalDateTime appliedAt) { this.appliedAt = appliedAt; }
 }
-public Integer
-getAppicationId() {
-return applicationId;
-}
-public void 
-setApplicationId(Integer appicationId){
-this.applicationId = applicationId;
-}
-public LocalDate
-getApplicationDate() {
-return applicationDate = applicationDate;
-}
-public ApplicationStatus
-getApplicationStatus(){
-return applicationStatus;
-}
-public void
-setApplicationStatus(ApplicationStatus applicationStatus) {
-this.applicatiomStatus = applicationStatus; }
-}
-
