@@ -1,53 +1,31 @@
 package com.ethiocareer.dto;
-import com.ethiocareer.entity.ApplicationStatus;
-import java.time.LocalDate;
+import com.ethiocareer.entity.Application;
+import java.time.LocalDateTime;
 public class ApplicationResponse {
-
-private integer id;
-private integer vacancyId;
-private integer jobSeekerId;
-private LocalDate applicationDate;
-private ApplicationStatus applicationStatus;
-
-public ApplicationResponse() {
-}
-public integer getId(){
-return id;
-}
-public void setId(integer id) {
-this.id = id;
-}
-public integer getvacancyId() {
-return vacancyId;
-}
-
-public void setvacancyId(integer vacancyId) {
-this.vacancyId = vacancyId;
-}
-
-public integer getJobSeekerId() {
-return jobSeekerId;
-}
-
-public void setJobSeekerId(integer jobSeekerId) {
-this.jobSeekerId = jobSeekerId;
-}
-
-public LocalDate getApplicationDate(){
-return applicationDate;
-}
-
-
-public void setApplicationDate(LocalDate applicationDate) {
-this.applicationDate = applicationDate;
-}
-
-public ApplicationStatus getApplicationStatus(){
-return applicationStatus;
-}
-public void
-setApplicationStatus(ApplicationStatus
-applicationStatus) {
-this.applicationStatus = applicationStatus;
-}
+    private Long id;
+    private Long vacancyId;
+    private String vacancyTitle;
+    private String companyName;
+    private Long jobSeekerId;
+    private String jobSeekerName;
+    private String jobSeekerEmail;
+    private String coverLetter;
+    private String status;
+    private LocalDateTime appliedAt;
+    private String cvFilePath;
+    public static ApplicationResponse from(Application a, String companyName, String cvFilePath){
+        ApplicationResponse r=new ApplicationResponse();
+        r.id=a.getId();r.vacancyId=a.getVacancy().getId();r.vacancyTitle=a.getVacancy().getTitle();
+        r.companyName=companyName;r.jobSeekerId=a.getJobSeeker().getId();
+        r.jobSeekerName=a.getJobSeeker().getFirstName()+" "+a.getJobSeeker().getLastName();
+        r.jobSeekerEmail=a.getJobSeeker().getEmail();r.coverLetter=a.getCoverLetter();
+        r.status=a.getStatus().name();r.appliedAt=a.getAppliedAt();r.cvFilePath=cvFilePath;
+        return r;
+    }
+    public Long getId(){return id;}public Long getVacancyId(){return vacancyId;}
+    public String getVacancyTitle(){return vacancyTitle;}public String getCompanyName(){return companyName;}
+    public Long getJobSeekerId(){return jobSeekerId;}public String getJobSeekerName(){return jobSeekerName;}
+    public String getJobSeekerEmail(){return jobSeekerEmail;}public String getCoverLetter(){return coverLetter;}
+    public String getStatus(){return status;}public LocalDateTime getAppliedAt(){return appliedAt;}
+    public String getCvFilePath(){return cvFilePath;}
 }
