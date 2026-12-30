@@ -1,15 +1,5 @@
 package com.ethiocareer.dto;
-import com.ethiocareer.entity.ApplicationStatus;
 public class StatusUpdateRequest {
-private ApplicationStatus applicationStatus;
-public StatusUpdateRequest() {
-}
-public ApplicationStatus getApplicationStatus(){
-return applicationStatus;
-}
-public void
-setApplicationStatus(ApplicationStatus
-applicationStatus) {
-this.applicationStatus = applicationStatus;
-}
+    private String status;
+    public String getStatus(){return status;}public void setStatus(String v){status=v;}
 }

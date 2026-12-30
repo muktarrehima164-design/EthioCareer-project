@@ -1,23 +1,7 @@
 package com.ethiocareer.dto;
-package com.ethiocareer.dto;
 public class ApplicationRequest {
-private Long vacancyId;
-private Long jobSeekerId;
-public ApplicationRequest(){
+    private Long vacancyId;
+    private String coverLetter;
+    public Long getVacancyId(){return vacancyId;}public void setVacancyId(Long v){vacancyId=v;}
+    public String getCoverLetter(){return coverLetter;}public void setCoverLetter(String v){coverLetter=v;}
 }
-public Long getVacancyId(){
-return VacancyId;
-}
-public void setVacancyId(Long vacancyId){
-this.vacancyId = vacancyId;
-}
-
-public Long getJobSeekerId(){
-return jobSeekerId;
-}
-public void setjobSeekerId(Long jobSeekerId){
-
-this.jobSeekerId = jobSeekerId;
-}
-}
-
