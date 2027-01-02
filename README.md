@@ -45,5 +45,5 @@ Run the unit tests with `mvn test`.
 5. ** StatusUpdateRequest.java **
    Recieves a request to change status of an application.
 6. ** ApplincationResponse.java **
-   Sends application information back as aresponse.
+   Sends application information back as a response.
 
